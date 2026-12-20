@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://heysapien.com/sitemap.xml
